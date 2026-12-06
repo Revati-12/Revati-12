@@ -10,14 +10,14 @@
 
 ## Projects
 
-- 🚗 2D Car Animation using Turbo C++
-- 💼 Personal Portfolio Website
+- 🚗 [2D Car Animation using Turbo C++](https://github.com/Revati-12/TurboC-Car-Animation)
+- 💼 [Personal Portfolio Website](PASTE_YOUR_PORTFOLIO_REPO_LINK_HERE)
 
 ## Connect With Me
 
-- LinkedIn
-- Medium
-- GitHub
+- LinkedIn: https://www.linkedin.com/in/revati-kale-a94120371
+- Medium: https://medium.com/@kalerevati3
+- GitHub: https://github.com/Revati-12
 
 <!--
 **Revati-12/Revati-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
