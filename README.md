@@ -48,6 +48,4 @@
 
 ---
 
-## 🐍 Contribution Snake
-
 ![Snake animation](https://github.com/Revati-12/Revati-12/blob/output/github-contribution-grid-snake.svg)
