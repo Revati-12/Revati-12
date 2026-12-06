@@ -36,7 +36,7 @@ Personal portfolio showcasing projects, skills, and learning journey.
 ## Connect
 
 - LinkedIn: www.linkedin.com/in/revati-kale-a94120371
-- Medium: medium.com/@kalerevati3
+- Medium: [www.medium.com/@kalerevati3](https://medium.com/@kalerevati3)
 
 ---
 
