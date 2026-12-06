@@ -1,51 +1,43 @@
-<h1 align="center">Hi 👋, I'm Revati Kale</h1>
-
-<h3 align="center">
-🚀 Space Technology Enthusiast | 💻 CSE Student
-</h3>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Third Year B.Tech CSE Student
-- 🚀 Interested in Space Technology & Software Development
-- 💻 Learning Web Development, DSA & Problem Solving
-- 🌱 Building projects and improving development skills
-
----
-
-## 🚀 Projects
-
-- 🚗 2D Car Animation using Turbo C++
-- 💼 Personal Portfolio Website
-
----
-
-## 🛠 Tech Stack
+<h1 align="center">Revati Kale</h1>
 
 <p align="center">
+Computer Science Engineering Student • Space Technology Enthusiast
+</p>
+
+---
+
+## About
+
+- 🎓 Third Year B.Tech in Computer Science Engineering
+- 🚀 Interested in Space Technology and Software Development
+- 💻 Currently learning Web Development and Data Structures
+- 🌱 Building projects and improving problem-solving skills
+
+---
+
+## Featured Projects
+
+### 🚗 2D Car Animation using Turbo C++
+Graphics-based animation project developed using C and Turbo C++.
+
+### 💼 Personal Portfolio Website
+Personal portfolio showcasing projects, skills, and learning journey.
+
+---
+
+## Tech Stack
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## Connect
 
-![](https://github-readme-stats.vercel.app/api?username=Revati-12&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Revati-12&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Revati-12&layout=compact&theme=tokyonight)
+- LinkedIn: www.linkedin.com/in/revati-kale-a94120371
+- Medium: medium.com/@kalerevati3
 
 ---
 
-## 🔗 Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/revati-kale-a94120371)
-
-[Medium](https://medium.com/@kalerevati3)
-
----
-
-![Snake animation](https://github.com/Revati-12/Revati-12/blob/output/github-contribution-grid-snake.svg)
+> "Small consistent efforts create extraordinary results."
