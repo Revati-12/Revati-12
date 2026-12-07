@@ -23,6 +23,10 @@ Graphics-based animation project developed using C and Turbo C++.
 ### 💼 Personal Portfolio Website
 Personal portfolio showcasing projects, skills, and learning journey.
 
+### 🚀 Mission Orbit: From Earth to Orbit
+Animated satellite launch simulator with live flight telemetry based on an ISRO PSLV flight profile (HTML, CSS, JavaScript).
+[Live demo](https://revati-12.github.io/mission-orbit/) · [Code](https://github.com/Revati-12/mission-orbit)
+
 ---
 
 ## Tech Stack
